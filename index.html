@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="png" href="img/icon.png" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+  <title>Sunset Weather</title>
+</head>
+<body>
+  <div id="screen">
+    <!-- top bar with custom location button -->
+    <div class="topbar">
+      <button class="set-loc-btn" id="setLocBtn">
+        <i class="fa-solid fa-pen-to-square"></i> Set My Location
+      </button>
+    </div>
+
+    <!-- custom location modal -->
+    <div class="loc-modal" id="locModal">
+      <div class="loc-card">
+        <h3>Set Your Location</h3>
+        <input type="text" id="customLocInput" placeholder="Enter city name (e.g. Karachi)" />
+        <div class="loc-actions">
+          <button id="saveLoc">Save</button>
+          <button id="resetLoc">Use GPS</button>
+          <button id="closeLoc">Cancel</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="city-name">
+      <i class="fa-solid fa-map-pin"></i>
+      <h1 id="city-name">Loading...</h1>
+    </div>
+
+    <div class="weather-icon-css">
+      <img class="weather-icon" src="img/sun.png" />
+    </div>
+
+    <div class="weather-description">
+      <div class="show-metric" id="metric">0°</div>
+      <div class="weather-details">
+        <div class="weather-main" id="weather-main">--</div>
+        <div class="h-f">
+          <div class="show-humidity">H: <span id="humidity">0</span>%</div>
+          <span class="sep">|</span>
+          <div class="show-humidity">F: <span id="feels-like">0</span>°</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="forcasts-box">
+      <div class="today-forecast">
+        <h4>TODAY</h4>
+        <div class="weather-icon-today">
+          <img class="weather-icons" src="img/sun.png" />
+        </div>
+        <div class="temp-today">
+          <span id="temp-min-today">0°</span><span> / </span><span id="temp-max-today">0°</span>
+        </div>
+        <div class="weather-main-today" id="weather-main">--</div>
+      </div>
+
+      <div class="future-forecast">
+        <h5>6-DAYS FORECAST</h5>
+        <div id="future-forecast-box"></div>
+      </div>
+    </div>
+
+    <nav>
+      <ul>
+        <li><a class="active" href="index.html"><i class="fa-solid fa-location-arrow"></i></a></li>
+        <li><a href="search.html"><i class="fa-solid fa-magnifying-glass"></i></a></li>
+        <li><a href="world.html"><i class="fa-solid fa-earth-americas"></i></a></li>
+      </ul>
+    </nav>
+  </div>
+  <script src="js/main.js"></script>
+</body>
+</html>
